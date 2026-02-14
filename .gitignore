@@ -1,0 +1,7 @@
+# Development directories
+models/
+src/__pycache__
+images/outputs/
+sample/
+.vscode
+venv/
